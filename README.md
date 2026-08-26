@@ -3,9 +3,9 @@
 This project analyzes loan applicant data to identify factors that influence loan defaults. It uses SQL for data cleaning, Excel for data preparation, and Power BI for visualization.
 
 #  Tools Used
-SQL
-Microsoft Excel
-Power BI
+#SQL
+#Microsoft Excel
+#Power BI
 
 # Project Workflow
 Data Cleaning using SQL
