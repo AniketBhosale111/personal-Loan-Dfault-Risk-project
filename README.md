@@ -8,12 +8,15 @@ This project analyzes loan applicant data to identify factors that influence loa
 - Power BI
 
 # Project Workflow
-Data Cleaning using SQL
-Data Processing in Excel
-Dashboard Creation in Power BI
-Business Insights
+- Data Cleaning using SQL
+- Data Processing in Excel
+- Dashboard Creation in Power BI
+- Business Insights
 
 # Key Insights
-Customers with lower credit scores have higher default rates.
-Higher income customers are less likely to default.
-Loan amount and repayment history significantly affect loan approval.
+- Customers with lower credit scores have higher default rates.
+- Higher income customers are less likely to default.
+- Loan amount and repayment history significantly affect loan approval.
+
+# Author
+Aniket Bhosale
